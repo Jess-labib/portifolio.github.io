@@ -254,3 +254,116 @@ a {
 .espaco {
     margin-bottom: 100px;
 }
+
+@media (max-width: 1000px) {
+  h1 {
+    font-size: 28px;
+    }
+    .sobre img {
+    width: 550px;
+    }
+    .carreira, .skills {
+    padding: 0 10%;
+    }
+    .its_me {
+    width: 400px;
+    }
+}
+
+@media (max-width: 800px) {
+  h1 {
+    font-size: 24px;
+    }
+    .sobre img {
+    width: 400px;
+    }
+    .carreira, .skills {
+    padding: 0 5%;
+    }
+    .its_me {
+    width: 350px;
+    }
+    .postit li {
+    font-size: 18px;
+    }
+}
+
+@media (max-width: 600px) {
+    .menu ul {
+        display: none;
+    }
+
+    .menu {
+        justify-content: center;
+    }
+
+     h1 {
+        font-size: 22px;
+        padding: 16px;
+    }
+    .sobre img {
+        width: 100%;
+    }
+    .carreira, .skills {
+        padding: 0 3%;
+    }
+    .its_me {
+        width: 300px;
+    }
+    .postit li {
+        font-size: 16px;
+    }
+
+    .info_contato  {
+        padding: 16px;
+    } 
+
+    .info_contato button {
+        padding: 13px;
+        font-weight: bold;
+        border-radius: 2px;
+        border: 0;
+        font-size: 14px;
+        gap: 6px;
+    }
+    .info_contato h2 {
+        font-size: 20px;
+    }
+    .info_contato h3 {
+        font-size: 16px;
+    }
+
+    .sobre {
+        justify-content: center;
+        flex-flow: column;
+    }
+
+    .experiencia {
+        flex-flow: column;
+    }
+
+    .postits {
+        flex-flow: column;  
+    }
+
+    .postit {
+        width: 100%;
+    }
+
+    .postit:first-child {
+        align-self: auto;
+    }
+
+    .postit img, .postit::after {
+        display: none;
+    }
+
+    .contato {
+        flex-flow: column-reverse;
+    }
+
+    .container-button {
+        justify-content: center;
+    }
+
+}
